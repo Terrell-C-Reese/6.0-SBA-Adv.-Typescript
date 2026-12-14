@@ -1,5 +1,5 @@
-import { calculateDiscount } from "../utils/discountCalculator.ts";
-import { calculateTax } from "../utils/taxCalculator.ts";
+import { calculateDiscount } from "../utils/discountCalculator";
+import { calculateTax } from "../utils/taxCalculator";
 
 export interface ProductData {
   id: number;
