@@ -1,5 +1,5 @@
-import { calculateDiscount } from "../utils/discountCalculator";
-import { calculateTax } from "../utils/taxCalculator";
+import { calculateDiscount } from "../utils/discountCalculator.js";
+import { calculateTax } from "../utils/taxCalculator.js";
 
 export interface ProductData {
   id: number;
@@ -33,7 +33,7 @@ export class Product {
   }
 
   public getTaxAmount(): number {
-    // Calculates tax on the discounted price (or use this.price if taxing pre-discount)
+    
     return calculateTax(this.getPriceWithDiscount(), this.category);
   }
 

@@ -1,5 +1,5 @@
-import { calculateDiscount } from "../utils/discountCalculator";
-import { calculateTax } from "../utils/taxCalculator";
+import { calculateDiscount } from "../utils/discountCalculator.js";
+import { calculateTax } from "../utils/taxCalculator.js";
 export class Product {
     id;
     title;

@@ -1,4 +1,4 @@
-import { APIError } from "../utils/errorHandler";
+import { APIError } from "../utils/errorHandler.js";
 const databaseAPI = "https://dummyjson.com/products";
 export async function getProducts(limit = 3) {
     try {

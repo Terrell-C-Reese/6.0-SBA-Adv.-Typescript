@@ -1,6 +1,11 @@
-import { Product } from "./models/Product";
-import { getProducts, getProductsByCategory } from "./services/apiService";
-import { handleError } from "./utils/errorHandler";
+import { Product } from "./models/Product.js";
+import { getProducts } from "./services/apiService.js";
+import { handleError } from "./utils/errorHandler.js";
+async function getProductsByCategory(category) {
+    // Fetch at least 30 items so groceries (starting at ID 16) are included
+    const items = await getProducts(30);
+    return items.filter((item) => item.category.toLowerCase() === category.toLowerCase());
+}
 async function runEcommerceSystem() {
     console.log("Fetching product catalog...\n");
     try {

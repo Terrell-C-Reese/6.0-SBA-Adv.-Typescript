@@ -1,4 +1,4 @@
-import { APIError } from "../utils/errorHandler";
+import { APIError } from "../utils/errorHandler.js";
 
 export interface RawProduct {
   id: number;
